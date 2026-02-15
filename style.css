@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("./image.png")
+    no-repeat center/cover;
+}
+
+/* Dark overlay */
+.overlay {
+    min-height: 100vh;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    width: 100%;
+    padding: 60px;
+}
+
+/* LEFT TEXT */
+.left {
+    width: 50%;
+    color: white;
+}
+
+.left h1 {
+    font-size: 45px;
+}
+
+.left p {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+}
+
+/* RIGHT FORM */
+.right {
+    width: 50%;
+}
+
+/* Rows */
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+}
+
+textarea {
+    height: 140px;
+}
+
+/* Center button */
+.center {
+    text-align: center;
+}
+
+/* Submit button */
+.submit {
+    margin-top: 20px;
+    padding: 14px 40px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Error */
+#error {
+    text-align: center;
+    margin-top: 15px;
+    color: red;
+}
+/* Bottom Contact Section */
+.contact-footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Optional: Glass effect */
+.contact-footer p {
+    margin: 3px;
+}
+

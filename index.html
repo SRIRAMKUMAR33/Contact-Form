@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+
+    <div class="container">
+
+        <!-- LEFT TEXT -->
+        <div class="left">
+            <h1>Contact Us</h1>
+            <p>
+               Feel free to contact us for any information or help. We will respond to your message as quickly as possible.
+            </p>
+            <button class="btn">LEARN MORE</button>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="right">
+            <form onsubmit="return validateForm()">
+
+                <div class="row">
+                    <input type="text" id="fullname" placeholder="Enter your Full Name">
+                    <input type="text" id="email" placeholder="Enter a valid email address">
+                </div>
+
+                <div class="row">
+                    <input type="text" id="mobile" placeholder="Enter Mobile Number">
+                    <input type="text" id="address" placeholder="Enter your address">
+                </div>
+
+                <textarea id="message" placeholder="Enter your message"></textarea>
+
+                <div class="center">
+                    <button type="submit" class="submit">SUBMIT</button>
+                </div>
+
+                <p id="error"></p>
+
+            </form>
+        </div>
+
+    </div>
+
+</div>
+<!-- Bottom Contact Info -->
+<div class="contact-footer">
+    <p>📞 +91 7603923036</p>
+    <p>📍 Coimatore, Tamil Nadu, India</p>
+    <p>✉ ksriram384@gmail.com</p>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
